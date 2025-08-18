@@ -6,8 +6,8 @@
 
 Sobre mí
 ---
-
 Soy estudiante de Licenciatura en Sistemas (UNLa) y me apasiona construir software funcional y escalable, actualmente me encuentro explorando el mundo de Java + Spring Boot, SQL y tecnologías de datos.
+
 ---
 
 🛠️ Tecnologías & Herramientas
@@ -23,6 +23,7 @@ Herramientas: Git/GitHub, Postman, Docker (básico).
 
 🌐 Conectemos
 ---
+
 [LinkedIn](https://www.linkedin.com/in/mateo-rivas-dev/)
 
 [Portfolio](https://mateorivas.vercel.app/) 
