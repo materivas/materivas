@@ -23,7 +23,7 @@ Frontend: HTML, CSS, un poco de JS (y empezando React 🚀)
 
 Herramientas: Git/GitHub, Postman, Docker (básico).
 
-
+---
 🌐 Conectemos
 
 [LinkedIn](https://www.linkedin.com/in/mateo-rivas-dev/)
