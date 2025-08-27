@@ -7,20 +7,6 @@
 ## About
 backend developer 
 
----
-
-## Stack
-
-Backend: Java, Spring Boot, Hibernate
-
-Databases: MySQL, PostgreSQL, MongoDB
-
-Frontend: HTML, CSS, un poco de JS (y empezando React 🚀)
-
-Herramientas: Git/GitHub, Postman, Docker (básico).
-
---- 
-
 ## Contact
 
 
