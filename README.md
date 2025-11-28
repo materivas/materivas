@@ -14,4 +14,4 @@ backend developer
 
 [Portfolio](https://mateorivas.vercel.app/) 
 
-📧 matiensoriv@gmail.com
+📧 rivasmateosebastian@gmail.com
